@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "TOPDON 浏览器工作台 · TikTok 主页采集",
+  "version": "1.0.0",
+  "description": "为 GitHub 浏览器工作台读取 TikTok 公开主页证据；只读，不发送消息。",
+  "permissions": ["scripting", "storage", "tabs"],
+  "host_permissions": [
+    "https://jiarongxu494-dotcom.github.io/tiktok-creator-workbench-browser/*",
+    "https://www.tiktok.com/*",
+    "https://*.tiktokcdn.com/*",
+    "https://*.tiktokcdn-us.com/*",
+    "https://*.tiktokcdn-eu.com/*"
+  ],
+  "background": {"service_worker": "background.js"},
+  "content_scripts": [{
+    "matches": ["https://jiarongxu494-dotcom.github.io/tiktok-creator-workbench-browser/*"],
+    "js": ["workbench-link.js"],
+    "run_at": "document_idle"
+  }],
+  "action": {"default_popup": "popup.html", "default_title": "TOPDON 浏览器工作台"}
+}

@@ -1,0 +1,9 @@
+1. 打开工作台网址：
+   https://jiarongxu494-dotcom.github.io/tiktok-creator-workbench-browser/
+
+2. 在工作台“连接浏览器”窗口下载 browser-extension.zip，解压到电脑。
+3. Edge 地址栏打开 edge://extensions/（Chrome 打开 chrome://extensions/）。
+4. 打开“开发人员模式” → “加载解压缩的扩展” → 选择解压后的 browser-extension 文件夹。
+5. 回到工作台，点击“连接浏览器” → “检测连接”。显示“已连接”后再开始 AI 判断。
+
+使用时保持同一浏览器已登录 TikTok（公开主页可不登录）。扩展只打开主页、读取简介/邮箱/作品/播放量/封面；遇到验证码请按页面提示人工处理，私密或需要登录的达人会标为待核实并继续后续记录。扩展不会发送私信或修改 TikTok 账号。
